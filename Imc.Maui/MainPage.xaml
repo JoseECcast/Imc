@@ -14,6 +14,7 @@
             <RowDefinition Height="Auto"/>
             <RowDefinition Height="Auto"/>
             <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
         </Grid.RowDefinitions>
 
         <Border
@@ -33,7 +34,8 @@
                 <Entry
                     Grid.Row="1"
                     Grid.Column="0"
-                    FontSize="Small"/>
+                    FontSize="Small"
+                    x:Name="PesoEntry"/>
                 <Label
                     Grid.Row="2"
                     Grid.Column="0"
@@ -42,7 +44,8 @@
                 <Entry
                     Grid.Row="3"
                     Grid.Column="0"
-                    FontSize="Small"/>
+                    FontSize="Small"
+                    x:Name="EstaturaEntry"/>
             </Grid>
 
         </Border>
@@ -55,10 +58,12 @@
             Grid.Column="0">
             <Button
                 Text="Calcular"
-                FontSize="Small"/>
+                FontSize="Small"
+                Clicked="OnCalcularButtonClicked"/>
             <Button
                 Text="Limpiar"
-                FontSize="Small"/>
+                FontSize="Small"
+                Clicked="OnLimpiarButtonClicked"/>
         </HorizontalStackLayout>
 
         <Border
@@ -83,10 +88,11 @@
                 <Label
                     Grid.Row="1"
                     Grid.Column="0"
-                Text="24.1234"
+                Text=""
                     FontSize="Medium"
-FontAttributes="Bold"
-HorizontalOptions="Center"/>
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                    x:Name="ImcLabel"/>
                 <Label
                     Grid.Row="2"
                     Grid.Column="0"
@@ -95,10 +101,11 @@ HorizontalOptions="Center"/>
                 <Label
                     Grid.Row="3"
                     Grid.Column="0"
-                    Text="Peso Normal"
+                    Text=""
                     FontSize="Medium"
                     FontAttributes="Bold"
-                    HorizontalOptions="Center"/>
+                    HorizontalOptions="Center"
+                    x:Name="SituacionNutricionalLabel"/>
 
             </Grid>
         </Border>
